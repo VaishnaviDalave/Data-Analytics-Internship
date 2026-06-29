@@ -1,0 +1,31 @@
+Task 3: Interactive Dashboard using Power BI
+Objective
+
+To create an interactive dashboard using Power BI for visualizing the Netflix Movies and TV Shows dataset and generating actionable insights.
+
+Tools Used
+Power BI Desktop
+Netflix Dataset
+Data Visualization Techniques
+
+Dashboard Features
+Movies vs TV Shows Analysis
+Country-wise Content Distribution
+Release Year Trend Analysis
+Rating Distribution Analysis
+Genre Analysis
+Interactive Slicers for Filtering
+
+Key Insights
+Movies dominate Netflix content.
+The United States contributes the highest number of titles.
+Netflix content increased significantly after 2015.
+TV-MA is one of the most common content ratings.
+International Movies are highly popular.
+
+Skills Learned
+Power BI Dashboard Development
+Data Visualization
+Interactive Filtering using Slicers
+Business Intelligence Concepts
+Insight Generation from Data
